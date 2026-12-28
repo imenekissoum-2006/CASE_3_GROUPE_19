@@ -1,0 +1,27 @@
+# Méthodologie – Analyse des images IHC
+
+## 1. Préparation des images
+Les neuf images IHC originales ont été conservées sans modification. Une copie de travail (*Duplicate*) a été créée pour chaque image afin de réaliser l'analyse.
+
+## 2. Color Deconvolution
+La méthode **Color Deconvolution**, avec le profil **H-DAB**, a été appliquée aux copies de travail afin de séparer les composantes de coloration. Le canal **Colour_2**, correspondant au signal DAB dans notre analyse, a été utilisé pour la quantification.
+
+Les images originales et les canaux extraits ont été conservés séparément.
+
+## 3. Seuillage (Thresholding)
+La méthode **Triangle** a été utilisée avec les paramètres suivants :
+- Minimum : 0
+- Maximum : 20
+
+Le seuillage a servi à identifier les régions correspondant au marquage DAB.
+
+## 4. Mesures quantitatives
+Les paramètres suivants ont été sélectionnés dans Fiji :
+- Area
+- Area Fraction (%)
+- Limit to threshold
+
+L'indicateur principal retenu est le **DAB Area Percentage**, exprimé en pourcentage de la surface présentant un marquage DAB.
+
+## 5. Organisation des résultats
+Les résultats ont été enregistrés dans des fichiers CSV. Les images originales, les copies de travail, les canaux Colour_2 et les captures d'écran ont été conservés pour assurer la traçabilité de l'analyse.
